@@ -873,6 +873,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../../guides/structured-output/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Structured Output
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../../guides/custom-providers/" class="md-nav__link">
         
   
@@ -2752,7 +2780,7 @@ does not accept a tools= argument.</p>
 <a id="__codelineno-0-598" name="__codelineno-0-598"></a><span class="sd">            template; or if tools is not None and its chat template</span>
 <a id="__codelineno-0-599" name="__codelineno-0-599"></a><span class="sd">            does not accept a tools= argument.</span>
 <a id="__codelineno-0-600" name="__codelineno-0-600"></a><span class="sd">    &quot;&quot;&quot;</span>
-<a id="__codelineno-0-601" name="__codelineno-0-601"></a>    <span class="bp">self</span><span class="o">.</span><span class="n">_reject_response_schema</span><span class="p">(</span><span class="n">response_schema</span><span class="p">)</span>
+<a id="__codelineno-0-601" name="__codelineno-0-601"></a>    <span class="bp">self</span><span class="o">.</span><span class="n">_check_response_schema</span><span class="p">(</span><span class="n">response_schema</span><span class="p">,</span> <span class="n">tools</span><span class="p">)</span>
 <a id="__codelineno-0-602" name="__codelineno-0-602"></a>    <span class="k">if</span> <span class="n">num_beams</span> <span class="o">&gt;</span> <span class="mi">1</span><span class="p">:</span>
 <a id="__codelineno-0-603" name="__codelineno-0-603"></a>        <span class="k">raise</span> <span class="n">InvalidRequestError</span><span class="p">(</span>
 <a id="__codelineno-0-604" name="__codelineno-0-604"></a>            <span class="s2">&quot;vLLM does not support beam search. Use num_beams=1 &quot;</span>

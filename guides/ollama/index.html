@@ -1019,6 +1019,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../structured-output/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Structured Output
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../custom-providers/" class="md-nav__link">
         
   
@@ -1910,7 +1938,7 @@
 <li>Telling the model in the prompt what you want still helps: the schema constrains the form of the reply, not its content.</li>
 <li><code>generate_batch()</code> accepts <code>response_schema</code> too. It is part of the cache key.</li>
 <li><code>response_schema</code> cannot be combined with <code>tools</code>; passing both raises <code>InvalidRequestError</code>.</li>
-<li>Only <code>OllamaProvider</code> supports it so far. The other providers raise <code>InvalidRequestError</code>.</li>
+<li>See the <a href="../structured-output/">structured output guide</a> for how other providers compare.</li>
 </ul>
 <h2 id="multimodal-vision-input">Multimodal (vision) input<a class="headerlink" href="#multimodal-vision-input" title="Permanent link">&para;</a></h2>
 <p>Vision models (e.g. <code>gemma3</code>, <code>llama3.2-vision</code>) accept image content blocks directly:</p>

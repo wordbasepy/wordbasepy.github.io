@@ -873,6 +873,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../../guides/structured-output/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Structured Output
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../../guides/custom-providers/" class="md-nav__link">
         
   
@@ -3134,7 +3162,7 @@ and the tokenizer's chat template does not support tools.</p>
 <a id="__codelineno-0-906" name="__codelineno-0-906"></a><span class="sd">            is not None and multimodal=True; or if tools is not None</span>
 <a id="__codelineno-0-907" name="__codelineno-0-907"></a><span class="sd">            and the tokenizer&#39;s chat template does not support tools.</span>
 <a id="__codelineno-0-908" name="__codelineno-0-908"></a><span class="sd">    &quot;&quot;&quot;</span>
-<a id="__codelineno-0-909" name="__codelineno-0-909"></a>    <span class="bp">self</span><span class="o">.</span><span class="n">_reject_response_schema</span><span class="p">(</span><span class="n">response_schema</span><span class="p">)</span>
+<a id="__codelineno-0-909" name="__codelineno-0-909"></a>    <span class="bp">self</span><span class="o">.</span><span class="n">_check_response_schema</span><span class="p">(</span><span class="n">response_schema</span><span class="p">,</span> <span class="n">tools</span><span class="p">)</span>
 <a id="__codelineno-0-910" name="__codelineno-0-910"></a>    <span class="k">if</span> <span class="ow">not</span> <span class="bp">self</span><span class="o">.</span><span class="n">multimodal</span> <span class="ow">and</span> <span class="n">_has_image_content</span><span class="p">(</span><span class="n">messages</span><span class="p">):</span>
 <a id="__codelineno-0-911" name="__codelineno-0-911"></a>        <span class="k">raise</span> <span class="n">InvalidRequestError</span><span class="p">(</span>
 <a id="__codelineno-0-912" name="__codelineno-0-912"></a>            <span class="s2">&quot;Message contains image content, but this HuggingFaceProvider &quot;</span>
